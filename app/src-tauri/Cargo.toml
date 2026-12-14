@@ -44,4 +44,4 @@ image = { version = "0.25.9", default-features = false, features = ["png", "jpeg
 ureq = { version = "3.5.2", default-features = false, features = ["rustls"] }
 
 [target."cfg(windows)".dependencies]
-windows-sys = { version = "0.61", features = ["Win32_System_Console"] }
+windows-sys = { version = "0.101", features = ["Win32_System_Console"] }
